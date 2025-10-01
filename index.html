@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Acordeón de Estudio</title> 
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-content container"> 
+            
+            <h1 class="navbar-title">Glosario By Kerin Gonzalez </h1>
+            
+        </div>
+    </nav>
+
+    <main class="container page-content feed-layout">
+        <aside class="sidebar-left card">
+            <h3>Índice de Contenidos</h3>
+            <ul class="table-of-contents">
+                <li><a href="#estructura" class="sidebar-link">Estructura</a></li>
+                <li><a href="#semantica" class="sidebar-link">Semántica</a></li>
+                <li><a href="#texto" class="sidebar-link">Texto y Contenedores</a></li>
+                <li><a href="#listas" class="sidebar-link">Listas</a></li>
+                <li><a href="#tablas" class="sidebar-link">Tablas</a></li>
+                <li><a href="#multimedia" class="sidebar-link">Multimedia</a></li>
+                <li><a href="#formularios" class="sidebar-link">Formularios</a></li>
+            </ul>
+        </aside>
+
+        <section class="feed">
+            <div id="estructura" class="glossary-section">
+                <h2>Elementos Explicados </h2>
+                <article class="card">
+                    <h3><code>&lt;!DOCTYPE html&gt;</code></h3>
+                    <p>Es una **instrucción inicial** que define la versión de HTML que se está utilizando (en este caso, HTML5). Debe ser el primer elemento en el archivo y asegura que el navegador interprete la página correctamente.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;html&gt;</code></h3>
+                    <p>Representa el **contenedor supremo** de la página. Es el elemento que envuelve todo el contenido y las secciones <code>&lt;head&gt;</code> y <code>&lt;body&gt;</code>.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;html lang="es"&gt;...&lt;/html&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;head&gt;</code></h3>
+                    <p>Contiene información técnica sobre el documento, como el set de caracteres, el título de la pestaña o los enlaces a archivos externos (CSS, íconos). **Su contenido no es visible** directamente en la ventana del navegador.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;head&gt;&lt;meta charset="UTF-8"&gt;&lt;/head&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;title&gt;</code></h3>
+                    <p>Asigna el nombre que se muestra en la **pestaña** o en la barra de título del navegador. Es un elemento obligatorio dentro de <code>&lt;head&gt;</code>.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;title&gt;Mi Glosario&lt;/title&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;body&gt;</code></h3>
+                    <p>Es la sección que contiene **todo el material visualizado** por el usuario: texto, enlaces, imágenes, y demás elementos interactivos.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;body&gt;&lt;p&gt;Contenido visible.&lt;/p&gt;&lt;/body&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="semantica" class="glossary-section">
+                <h2>Secciones Semánticas (Organización del Contenido)</h2>
+                <article class="card">
+                    <h3><code>&lt;header&gt;</code></h3>
+                    <p>Utilizado para introducir contenido, generalmente en la parte superior. A menudo contiene un logo, el título principal o elementos de navegación secundarios. Se puede usar en la página o dentro de una sección.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;header&gt;&lt;h1&gt;Mi Web&lt;/h1&gt;&lt;/header&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;nav&gt;</code></h3>
+                    <p>Designa una colección de **links principales** para navegar por el sitio web. Es esencial para la accesibilidad y la estructura.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;nav&gt;&lt;a href="#"&gt;Inicio&lt;/a&gt;&lt;/nav&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;main&gt;</code></h3>
+                    <p>Identifica el **contenido central y dominante** de la página. Debe ser único y no debe incluir elementos repetidos en otras páginas como sidebars o footers.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;main&gt;... Contenido Único ...&lt;/main&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;aside&gt;</code></h3>
+                    <p>Sirve para bloques de contenido que tienen una **relación indirecta o suplementaria** con el contenido principal, como cuadros de información adicional o barras laterales.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;aside&gt;Ver también...&lt;/aside&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;footer&gt;</code></h3>
+                    <p>Coloca la información de cierre de una página o sección, como datos de contacto, aviso de derechos de autor (copyright) o enlaces de documentación.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;footer&gt;&copy; 2024&lt;/footer&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="texto" class="glossary-section">
+                <h2>Texto y Contenedores Generales</h2>
+                <article class="card">
+                    <h3><code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code></h3>
+                    <p>Definen los **títulos y subtítulos** del contenido. <code>&lt;h1&gt;</code> posee la jerarquía más alta y es el más importante para la estructura de la página.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;h2&gt;Subtítulo&lt;/h2&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;p&gt;</code></h3>
+                    <p>Se utiliza para delimitar un bloque de **texto normal**. Es el elemento base para párrafos.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;p&gt;Este es un párrafo de ejemplo.&lt;/p&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;a&gt;</code></h3>
+                    <p>Crea un **enlace de navegación** que dirige al usuario a otra página, sección o archivo. El atributo **href** es indispensable para indicar la dirección de destino.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;a href="pagina.html"&gt;Ir a la página&lt;/a&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;div&gt;</code></h3>
+                    <p>Es un elemento de **agrupación genérico** a nivel de bloque. Su función principal es servir como "caja" para aplicar estilos CSS o manejar colecciones de elementos con JavaScript.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;div class="seccion"&gt;...&lt;/div&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;span&gt;</code></h3>
+                    <p>Un elemento de **agrupación en línea**. Se utiliza para aislar una frase o palabra dentro de un bloque de texto y aplicarle un estilo específico sin afectar el flujo del párrafo.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;p&gt;Texto con &lt;span class="resaltado"&gt;estilo especial&lt;/span&gt;.&lt;/p&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="listas" class="glossary-section">
+                <h2>Listas</h2>
+                <article class="card">
+                    <h3><code>&lt;ul&gt;</code> y <code>&lt;ol&gt;</code></h3>
+                    <p><code>&lt;ul&gt;</code> crea un listado donde el **orden no importa** (con viñetas). <code>&lt;ol&gt;</code> crea un listado **secuencial** (numerado o alfabético).</p>
+                    <div class="code-example">
+                        <pre><code>&lt;ul&gt;&lt;li&gt;Item 1&lt;/li&gt;&lt;/ul&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;li&gt;</code></h3>
+                    <p>Cada instancia representa un **punto o ítem** individual dentro de una lista, ya sea ordenada (<code>&lt;ol&gt;</code>) o desordenada (<code>&lt;ul&gt;</code>).</p>
+                    <div class="code-example">
+                        <pre><code>&lt;li&gt;Elemento de la lista&lt;/li&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code> y <code>&lt;dd&gt;</code></h3>
+                    <p>Estructura una **lista de términos y sus correspondientes definiciones**. <code>&lt;dt&gt;</code> (término) es seguido por <code>&lt;dd&gt;</code> (descripción detallada).</p>
+                    <div class="code-example">
+                        <pre><code>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="tablas" class="glossary-section">
+                <h2>Tablas de Datos</h2>
+                <article class="card">
+                    <h3><code>&lt;table&gt;</code></h3>
+                    <p>El elemento base para construir una **cuadrícula de datos** organizada en filas y columnas.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;table&gt;...filas y celdas...&lt;/table&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code> y <code>&lt;td&gt;</code></h3>
+                    <p><code>&lt;tr&gt;</code> marca una **fila horizontal**. <code>&lt;th&gt;</code> es la celda usada para **encabezados** (títulos de columna/fila), y <code>&lt;td&gt;</code> es una celda de **contenido regular**.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;tr&gt;&lt;th&gt;Título&lt;/th&gt;&lt;td&gt;Dato&lt;/td&gt;&lt;/tr&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code> y <code>&lt;tfoot&gt;</code></h3>
+                    <p>Permiten dividir semánticamente el contenido de la tabla en su **cabecera**, su **cuerpo principal de datos**, y su **pie** (resumen o notas), respectivamente.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;table&gt;&lt;thead&gt;...&lt;/thead&gt;&lt;tbody&gt;...&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="multimedia" class="glossary-section">
+                <h2>Multimedia</h2>
+                <article class="card">
+                    <h3><code>&lt;img&gt;</code></h3>
+                    <p>Inserta una **imagen estática** en la página. Requiere el atributo **src** (fuente del archivo) y el atributo **alt** (descripción textual obligatoria para accesibilidad).</p>
+                    <div class="code-example">
+                        <pre><code>&lt;img src="foto.jpg" alt="Descripción de la foto"&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code></h3>
+                    <p>Estos tags permiten la **incrustación de contenido audiovisual**. El atributo **controls** es vital para proporcionar la interfaz de reproducción.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;video controls src="video.mp4"&gt;&lt;/video&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;source&gt;</code></h3>
+                    <p>Se utiliza dentro de las etiquetas <code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code> para especificar **varios archivos o rutas** de medios. El navegador seleccionará el formato que pueda reproducir.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;audio controls&gt;&lt;source src="audio.mp3"&gt;&lt;/audio&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+
+            <div id="formularios" class="glossary-section">
+                <h2>Formularios de Interacción</h2>
+                <article class="card">
+                    <h3><code>&lt;form&gt;</code></h3>
+                    <p>Define la **estructura contenedora** para los elementos interactivos que están diseñados para enviar datos al servidor (a través de los atributos *method* y *action*).</p>
+                    <div class="code-example">
+                        <pre><code>&lt;form action="/enviar" method="POST"&gt;...&lt;/form&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;input&gt;</code></h3>
+                    <p>El elemento de interacción más **flexible**. Su propósito (caja de texto, botón de radio, casilla de verificación, etc.) está determinado por su atributo **type**.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;input type="email" placeholder="Correo"&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;label&gt;</code></h3>
+                    <p>Asocia una **descripción de texto** a un control de formulario (como un <code>&lt;input&gt;</code>). Al mejorar la usabilidad (hacer clic en la etiqueta enfoca el campo), también es clave para la accesibilidad.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;select&gt;</code> y <code>&lt;option&gt;</code></h3>
+                    <p><code>&lt;select&gt;</code> genera una lista de selección **desplegable**. Cada <code>&lt;option&gt;</code> representa una de las **posibles opciones** a elegir dentro de esa lista.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;select&gt;&lt;option&gt;Opción 1&lt;/option&gt;&lt;/select&gt;</code></pre>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3><code>&lt;textarea&gt;</code></h3>
+                    <p>Crea un campo para ingresar **grandes cantidades de texto** que pueden abarcar múltiples líneas, a diferencia del *input type="text"*.</p>
+                    <div class="code-example">
+                        <pre><code>&lt;textarea rows="4" cols="50"&gt;&lt;/textarea&gt;</code></pre>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+    </footer>
+</body>
+</html>
